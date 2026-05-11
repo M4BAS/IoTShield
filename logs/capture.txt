@@ -1,0 +1,18 @@
+IoT Traffic Capture Report
+=======================================================
+Generated: 2026-03-08 20:02:41
+
+FINDING: IoT devices transmit data in plaintext.
+An attacker on the same network can intercept:
+  - Authentication credentials (username/password)
+  - Session tokens
+  - Device state (location, power, temperature)
+  - Sensitive data (camera footage logs, schedules)
+
+MITIGATION:
+  - Enable TLS on all device communications
+  - Use certificate pinning where possible
+  - Segment IoT devices on a separate VLAN
+  - Monitor for unexpected traffic patterns
+
+=======================================================

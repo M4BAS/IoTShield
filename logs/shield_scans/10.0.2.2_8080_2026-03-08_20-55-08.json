@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-03-08 20:55:08",
+  "host": "10.0.2.2",
+  "port": 8080,
+  "score": 70,
+  "risk": "MEDIUM",
+  "findings": [
+    {
+      "severity": "HIGH",
+      "message": "Dangerous port open \u2014 8080: HTTP alternate \u2014 possible admin panel",
+      "mitigation": {
+        "what": "Your device's admin panel is accessible over unencrypted HTTP. Login credentials and all settings changes travel in plaintext.",
+        "risk": "Anyone monitoring the network can capture your admin password the moment you log in.",
+        "steps": [
+          "In the device admin panel, find Settings \u2192 Web Interface \u2192 Enable HTTPS",
+          "If HTTPS is available, disable HTTP access and use HTTPS only (typically port 443 or 8443)",
+          "Accept any self-signed certificate warning in your browser for local devices",
+          "If HTTPS is not available, only access the admin panel from a trusted, private network",
+          "Block the HTTP admin port on your router from external access"
+        ]
+      }
+    },
+    {
+      "severity": "LOW",
+      "message": "No default credentials accepted \u2713",
+      "mitigation": null
+    },
+    {
+      "severity": "HIGH",
+      "message": "TLS handshake failed \u2014 possible misconfiguration",
+      "mitigation": {
+        "what": "The device does not use TLS/SSL encryption, meaning all data between you and the device travels in plaintext over the network.",
+        "risk": "Login credentials, device commands, and private data can be intercepted by anyone on the same network using packet sniffing tools.",
+        "steps": [
+          "Update the device firmware \u2014 newer versions often add TLS support",
+          "Enable HTTPS in the device's web interface if available",
+          "Check the manufacturer's security advisory page for TLS support status",
+          "If TLS is unsupported, isolate the device on a dedicated IoT network segment",
+          "Consider using a reverse proxy (like nginx) with TLS termination if the device supports it"
+        ]
+      }
+    }
+  ]
+}

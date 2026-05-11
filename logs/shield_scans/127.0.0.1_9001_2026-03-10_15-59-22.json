@@ -1,0 +1,115 @@
+{
+  "timestamp": "2026-03-10 15:59:22",
+  "host": "127.0.0.1",
+  "port": 9001,
+  "score": 0,
+  "risk": "HIGH",
+  "findings": [
+    {
+      "severity": "HIGH",
+      "message": "Dangerous port open \u2014 8080: HTTP alternate \u2014 possible admin panel",
+      "mitigation": {
+        "what": "Your device's admin panel is accessible over unencrypted HTTP. Login credentials and all settings changes travel in plaintext.",
+        "risk": "Anyone monitoring the network can capture your admin password the moment you log in.",
+        "steps": [
+          "In the device admin panel, find Settings \u2192 Web Interface \u2192 Enable HTTPS",
+          "If HTTPS is available, disable HTTP access and use HTTPS only (typically port 443 or 8443)",
+          "Accept any self-signed certificate warning in your browser for local devices",
+          "If HTTPS is not available, only access the admin panel from a trusted, private network",
+          "Block the HTTP admin port on your router from external access"
+        ]
+      }
+    },
+    {
+      "severity": "HIGH",
+      "message": "Default credentials accepted: admin / admin",
+      "mitigation": {
+        "what": "Your device is using factory-set username/password combinations like 'admin/admin'. These are publicly known and the first thing any attacker tries.",
+        "risk": "An attacker can log into your device remotely and take full control \u2014 turning cameras on/off, changing settings, or using it to attack other devices.",
+        "steps": [
+          "Open your device's admin panel in a web browser (usually http://192.168.1.x)",
+          "Navigate to Settings \u2192 Security \u2192 Change Password (varies by device)",
+          "Set a strong password: at least 12 characters with uppercase, lowercase, numbers, and symbols (e.g. G#9kLm!2pQrT)",
+          "Never reuse passwords from other accounts",
+          "Write it down and store it securely, or use a password manager like Bitwarden",
+          "Disable remote admin access if you don't need it"
+        ]
+      }
+    },
+    {
+      "severity": "HIGH",
+      "message": "Device state readable WITHOUT authentication \u2014 unauthenticated access",
+      "mitigation": {
+        "what": "Parts of your device can be accessed or controlled without any login. This means anyone who can reach the device on the network can interact with it freely.",
+        "risk": "Sensitive data like your camera feed, temperature schedules, or door status can be read by anyone on your network \u2014 or the internet if the device is exposed.",
+        "steps": [
+          "Go to your device settings and enable 'Require Authentication' or 'Login Required'",
+          "Disable the device's local API if you don't actively use it",
+          "Set up your router's firewall to block the device's port from outside your home network",
+          "Assign the device a static private IP and restrict access using your router's access control list",
+          "Check for a firmware update that enforces authentication by default"
+        ]
+      }
+    },
+    {
+      "severity": "HIGH",
+      "message": "TLS handshake failed \u2014 possible misconfiguration",
+      "mitigation": {
+        "what": "The device does not use TLS/SSL encryption, meaning all data between you and the device travels in plaintext over the network.",
+        "risk": "Login credentials, device commands, and private data can be intercepted by anyone on the same network using packet sniffing tools.",
+        "steps": [
+          "Update the device firmware \u2014 newer versions often add TLS support",
+          "Enable HTTPS in the device's web interface if available",
+          "Check the manufacturer's security advisory page for TLS support status",
+          "If TLS is unsupported, isolate the device on a dedicated IoT network segment",
+          "Consider using a reverse proxy (like nginx) with TLS termination if the device supports it"
+        ]
+      }
+    },
+    {
+      "severity": "MED",
+      "message": "Device info disclosed without authentication",
+      "mitigation": {
+        "what": "Parts of your device can be accessed or controlled without any login. This means anyone who can reach the device on the network can interact with it freely.",
+        "risk": "Sensitive data like your camera feed, temperature schedules, or door status can be read by anyone on your network \u2014 or the internet if the device is exposed.",
+        "steps": [
+          "Go to your device settings and enable 'Require Authentication' or 'Login Required'",
+          "Disable the device's local API if you don't actively use it",
+          "Set up your router's firewall to block the device's port from outside your home network",
+          "Assign the device a static private IP and restrict access using your router's access control list",
+          "Check for a firmware update that enforces authentication by default"
+        ]
+      }
+    },
+    {
+      "severity": "HIGH",
+      "message": "Outdated firmware detected: v1.0.0",
+      "mitigation": {
+        "what": "Your device is running old firmware that may contain known security vulnerabilities. Manufacturers regularly release patches for discovered weaknesses.",
+        "risk": "Attackers actively exploit known vulnerabilities in old firmware. There may be public exploit code specifically targeting your device version.",
+        "steps": [
+          "Open the device's admin panel and go to Settings \u2192 Firmware \u2192 Check for Updates",
+          "Enable automatic updates if the option exists",
+          "Visit the manufacturer's website and download the latest firmware manually if auto-update isn't available",
+          "Follow the manufacturer's guide to flash/update the firmware",
+          "After updating, verify the new version number in Settings \u2192 About",
+          "Subscribe to the manufacturer's security newsletter to be notified of future updates"
+        ]
+      }
+    },
+    {
+      "severity": "MED",
+      "message": "HTTP server banner exposed: Server: Werkzeug/3.1.3 Python/3.13.2",
+      "mitigation": {
+        "what": "The device's web server reveals its software name and version in HTTP response headers. This is called 'banner grabbing'.",
+        "risk": "Attackers use this to look up known vulnerabilities for that exact server version and craft targeted attacks.",
+        "steps": [
+          "Update firmware \u2014 newer versions often suppress server banners",
+          "If the device runs a configurable web server, set 'server_tokens off' in its config",
+          "Use a reverse proxy to strip revealing headers before they reach clients",
+          "Not all devices allow this to be changed \u2014 if so, ensure all other security measures are in place"
+        ]
+      }
+    }
+  ]
+}

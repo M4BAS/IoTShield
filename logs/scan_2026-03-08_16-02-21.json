@@ -1,0 +1,153 @@
+{
+  "timestamp": "2026-03-08 16:02:21",
+  "results": [
+    {
+      "device_id": "bulb-001",
+      "device_type": "SmartBulb",
+      "host": "127.0.0.1",
+      "port": 9001,
+      "findings": [
+        [
+          "LOW",
+          "Firmware appears up to date: v2.4.1"
+        ],
+        [
+          "INFO",
+          "Port 9001 open (primary service)"
+        ],
+        [
+          "INFO",
+          "Port 9002 open (primary service)"
+        ],
+        [
+          "LOW",
+          "No default credentials accepted \u2713"
+        ],
+        [
+          "LOW",
+          "Status endpoint requires authentication \u2713"
+        ],
+        [
+          "LOW",
+          "Commands require authentication \u2713"
+        ],
+        [
+          "LOW",
+          "Encryption enabled: TLS \u2713"
+        ]
+      ],
+      "score": 100,
+      "risk_level": "LOW"
+    },
+    {
+      "device_id": "therm-001",
+      "device_type": "SmartThermostat",
+      "host": "127.0.0.1",
+      "port": 9002,
+      "findings": [
+        [
+          "LOW",
+          "Firmware appears up to date: v2.4.1"
+        ],
+        [
+          "INFO",
+          "Port 9002 open (primary service)"
+        ],
+        [
+          "INFO",
+          "Port 9003 open (primary service)"
+        ],
+        [
+          "LOW",
+          "No default credentials accepted \u2713"
+        ],
+        [
+          "LOW",
+          "Status endpoint requires authentication \u2713"
+        ],
+        [
+          "LOW",
+          "Commands require authentication \u2713"
+        ],
+        [
+          "LOW",
+          "Encryption enabled: TLS \u2713"
+        ]
+      ],
+      "score": 100,
+      "risk_level": "LOW"
+    },
+    {
+      "device_id": "cam-001",
+      "device_type": "SmartCamera",
+      "host": "127.0.0.1",
+      "port": 9003,
+      "findings": [
+        [
+          "LOW",
+          "Firmware appears up to date: v2.4.1"
+        ],
+        [
+          "INFO",
+          "Port 9003 open (primary service)"
+        ],
+        [
+          "INFO",
+          "Port 9004 open (primary service)"
+        ],
+        [
+          "LOW",
+          "No default credentials accepted \u2713"
+        ],
+        [
+          "LOW",
+          "Status endpoint requires authentication \u2713"
+        ],
+        [
+          "LOW",
+          "Commands require authentication \u2713"
+        ],
+        [
+          "LOW",
+          "Encryption enabled: TLS \u2713"
+        ]
+      ],
+      "score": 100,
+      "risk_level": "LOW"
+    },
+    {
+      "device_id": "bulb-002",
+      "device_type": "SmartBulb",
+      "host": "127.0.0.1",
+      "port": 9004,
+      "findings": [
+        [
+          "LOW",
+          "Firmware appears up to date: v2.4.1"
+        ],
+        [
+          "INFO",
+          "Port 9004 open (primary service)"
+        ],
+        [
+          "LOW",
+          "No default credentials accepted \u2713"
+        ],
+        [
+          "LOW",
+          "Status endpoint requires authentication \u2713"
+        ],
+        [
+          "LOW",
+          "Commands require authentication \u2713"
+        ],
+        [
+          "LOW",
+          "Encryption enabled: TLS \u2713"
+        ]
+      ],
+      "score": 100,
+      "risk_level": "LOW"
+    }
+  ]
+}

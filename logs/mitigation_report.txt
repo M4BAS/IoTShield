@@ -1,0 +1,46 @@
+IoT Mitigation Report
+Generated: 2026-03-08 15:51:33
+=======================================================
+
+FIXES APPLIED
+-------------------------------------------------------
+Device : bulb-001 (SmartBulb)
+  ✔ Default credentials replaced with operator-defined password
+  ✔ Closed dangerous ports: 23 (Telnet), 80 (HTTP)
+  ✔ TLS encryption enabled
+  ✔ Firmware updated to v2.4.1
+  ✔ Authentication enforced on all endpoints
+  New credentials: admin / @Randomuser__123
+
+Device : therm-001 (SmartThermostat)
+  ✔ Default credentials replaced with operator-defined password
+  ✔ Closed dangerous ports: 23 (Telnet), 80 (HTTP)
+  ✔ TLS encryption enabled
+  ✔ Firmware updated to v2.4.1
+  ✔ Authentication enforced on all endpoints
+  New credentials: admin / @Randomuser__123
+
+Device : cam-001 (SmartCamera)
+  ✔ Default credentials replaced with operator-defined password
+  ✔ Closed dangerous ports: 23 (Telnet), 80 (HTTP), 554 (RTSP), 8080 (HTTP-alt)
+  ✔ TLS encryption enabled
+  ✔ Firmware updated to v2.4.1
+  ✔ Authentication enforced on all endpoints
+  New credentials: admin / @Randomuser__123
+
+Device : bulb-002 (SmartBulb)
+  ✔ Default credentials replaced with operator-defined password
+  ✔ Closed dangerous ports: 23 (Telnet), 80 (HTTP)
+  ✔ TLS encryption enabled
+  ✔ Firmware updated to v2.4.1
+  ✔ Authentication enforced on all endpoints
+  New credentials: admin / @Randomuser__123
+
+
+SCORE COMPARISON
+-------------------------------------------------------
+Device                Before   After   Change
+bulb-001                  20     100      +80
+therm-001                 20     100      +80
+cam-001                    0     100     +100
+bulb-002                  20     100      +80

@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-03-31 13:25:52",
+  "host": "192.168.0.1",
+  "port": 80,
+  "score": 65,
+  "risk": "MEDIUM",
+  "findings": [
+    {
+      "severity": "HIGH",
+      "message": "Dangerous port open \u2014 80: HTTP \u2014 unencrypted web interface",
+      "mitigation": {
+        "what": "Your device's admin panel is accessible over unencrypted HTTP. Login credentials and all settings changes travel in plaintext.",
+        "risk": "Anyone monitoring the network can capture your admin password the moment you log in.",
+        "steps": [
+          "In the device admin panel, find Settings \u2192 Web Interface \u2192 Enable HTTPS",
+          "If HTTPS is available, disable HTTP access and use HTTPS only (typically port 443 or 8443)",
+          "Accept any self-signed certificate warning in your browser for local devices",
+          "If HTTPS is not available, only access the admin panel from a trusted, private network",
+          "Block the HTTP admin port on your router from external access"
+        ]
+      }
+    },
+    {
+      "severity": "LOW",
+      "message": "No default credentials accepted \u2713",
+      "mitigation": null
+    },
+    {
+      "severity": "HIGH",
+      "message": "No TLS/SSL detected \u2014 all traffic is plaintext",
+      "mitigation": {
+        "what": "Your device sends and receives data without any encryption. Anyone on the same WiFi network can intercept and read everything \u2014 like reading a postcard instead of a sealed letter.",
+        "risk": "Attackers can use tools like Wireshark or tcpdump to capture your passwords, video streams, and commands in real time.",
+        "steps": [
+          "Check your device manufacturer's website for a firmware update that enables TLS/HTTPS",
+          "In your device settings, look for 'Enable HTTPS' or 'Secure Connection' and turn it on",
+          "If using MQTT, switch from port 1883 to port 8883 (MQTT over TLS)",
+          "Place IoT devices on a separate WiFi network (IoT VLAN) so they're isolated from your main devices",
+          "Use a VPN or firewall to prevent IoT devices from communicating outside your home network",
+          "If the device never gets a firmware update enabling encryption, consider replacing it with a more secure model"
+        ]
+      }
+    }
+  ]
+}

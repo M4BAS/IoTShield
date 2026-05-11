@@ -1,0 +1,133 @@
+{
+  "timestamp": "2026-05-09 10:51:57",
+  "results": [
+    {
+      "device_id": "bulb-001",
+      "device_type": "SmartBulb",
+      "host": "127.0.0.1",
+      "port": 9001,
+      "findings": [
+        [
+          "HIGH",
+          "Outdated firmware detected: v1.0.0"
+        ],
+        [
+          "INFO",
+          "Port 9001 open (primary service)"
+        ],
+        [
+          "HIGH",
+          "Default credentials work! \u2192 admin / admin"
+        ],
+        [
+          "HIGH",
+          "Device state readable WITHOUT authentication!"
+        ],
+        [
+          "HIGH",
+          "All traffic is PLAINTEXT \u2014 no TLS/SSL in use"
+        ]
+      ],
+      "score": 20,
+      "risk_level": "HIGH"
+    },
+    {
+      "device_id": "therm-001",
+      "device_type": "SmartThermostat",
+      "host": "127.0.0.1",
+      "port": 9002,
+      "findings": [
+        [
+          "HIGH",
+          "Outdated firmware detected: v1.0.0"
+        ],
+        [
+          "INFO",
+          "Port 9002 open (primary service)"
+        ],
+        [
+          "HIGH",
+          "Default credentials work! \u2192 admin / admin"
+        ],
+        [
+          "HIGH",
+          "Device state readable WITHOUT authentication!"
+        ],
+        [
+          "HIGH",
+          "All traffic is PLAINTEXT \u2014 no TLS/SSL in use"
+        ]
+      ],
+      "score": 20,
+      "risk_level": "HIGH"
+    },
+    {
+      "device_id": "cam-001",
+      "device_type": "SmartCamera",
+      "host": "127.0.0.1",
+      "port": 9003,
+      "findings": [
+        [
+          "HIGH",
+          "Outdated firmware detected: v1.0.0"
+        ],
+        [
+          "INFO",
+          "Port 9003 open (primary service)"
+        ],
+        [
+          "HIGH",
+          "Dangerous port open \u2014 8080: HTTP alternate (admin panel exposed)"
+        ],
+        [
+          "HIGH",
+          "Default credentials work! \u2192 admin / admin"
+        ],
+        [
+          "HIGH",
+          "Device state readable WITHOUT authentication!"
+        ],
+        [
+          "HIGH",
+          "Sensitive command executed WITHOUT authentication!"
+        ],
+        [
+          "HIGH",
+          "All traffic is PLAINTEXT \u2014 no TLS/SSL in use"
+        ]
+      ],
+      "score": 0,
+      "risk_level": "HIGH"
+    },
+    {
+      "device_id": "bulb-002",
+      "device_type": "SmartBulb",
+      "host": "127.0.0.1",
+      "port": 9004,
+      "findings": [
+        [
+          "HIGH",
+          "Outdated firmware detected: v1.0.0"
+        ],
+        [
+          "INFO",
+          "Port 9004 open (primary service)"
+        ],
+        [
+          "HIGH",
+          "Default credentials work! \u2192 admin / admin"
+        ],
+        [
+          "HIGH",
+          "Device state readable WITHOUT authentication!"
+        ],
+        [
+          "HIGH",
+          "All traffic is PLAINTEXT \u2014 no TLS/SSL in use"
+        ]
+      ],
+      "score": 20,
+      "risk_level": "HIGH"
+    }
+  ]
+}

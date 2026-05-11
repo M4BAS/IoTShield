@@ -1,0 +1,49 @@
+IoT Vulnerability Scan Report
+Generated: 2026-04-28 18:18:50
+=======================================================
+
+Device  : bulb-001 (SmartBulb)
+Address : 127.0.0.1:9001
+Score   : 20/100
+Risk    : HIGH
+Findings:
+  [HIGH] Outdated firmware detected: v1.0.0
+  [INFO] Port 9001 open (primary service)
+  [HIGH] Default credentials work! → admin / admin
+  [HIGH] Device state readable WITHOUT authentication!
+  [HIGH] All traffic is PLAINTEXT — no TLS/SSL in use
+
+Device  : therm-001 (SmartThermostat)
+Address : 127.0.0.1:9002
+Score   : 20/100
+Risk    : HIGH
+Findings:
+  [HIGH] Outdated firmware detected: v1.0.0
+  [INFO] Port 9002 open (primary service)
+  [HIGH] Default credentials work! → admin / admin
+  [HIGH] Device state readable WITHOUT authentication!
+  [HIGH] All traffic is PLAINTEXT — no TLS/SSL in use
+
+Device  : cam-001 (SmartCamera)
+Address : 127.0.0.1:9003
+Score   : 0/100
+Risk    : HIGH
+Findings:
+  [HIGH] Outdated firmware detected: v1.0.0
+  [INFO] Port 9003 open (primary service)
+  [HIGH] Default credentials work! → admin / admin
+  [HIGH] Device state readable WITHOUT authentication!
+  [HIGH] Sensitive command executed WITHOUT authentication!
+  [HIGH] All traffic is PLAINTEXT — no TLS/SSL in use
+
+Device  : bulb-002 (SmartBulb)
+Address : 127.0.0.1:9004
+Score   : 20/100
+Risk    : HIGH
+Findings:
+  [HIGH] Outdated firmware detected: v1.0.0
+  [INFO] Port 9004 open (primary service)
+  [HIGH] Default credentials work! → admin / admin
+  [HIGH] Device state readable WITHOUT authentication!
+  [HIGH] All traffic is PLAINTEXT — no TLS/SSL in use
+
